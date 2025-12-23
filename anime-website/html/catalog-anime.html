@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <title>Каталог аниме</title>
+</head>
+<body class="body-catalog-anime">
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="main.html" class="logo">AniLib</a>
+            <nav class="nav-links">
+                <a href="catalog-anime.html" class="nav-link">Каталог</a>
+                <a href="top-anime.html" class="nav-link">Топ</a>
+                <a href="random-anime.html" class="nav-link">Случайное аниме</a>
+            </nav>
+        </div>
+    </header>
+    <main class="main-catalog-anime">
+        <aside class="filter-sidebar">
+            <h2 class="sidebar-title">Фильтры</h2>
+            <div class="filter-group">
+                <h3 class="filter-title">Статус</h3>
+                <section class="status-filters">
+                    <label class="filter-option">
+                        <input type="radio" name="status" value="all" checked>
+                        <span>Все</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="status" value="airing">
+                        <span>Онгоинг</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="status" value="complete">
+                        <span>Завершен</span>
+                    </label>
+                    <label class="filter-option">
+                        <input type="radio" name="status" value="upcoming">
+                        <span>Анонс</span>
+                    </label>
+                </section>
+            </div>
+            <div class="filter-actions">
+                <button id="apply-filters" class="filter-button ">Применить</button>
+                <button id="reset-filters" class="filter-button secondary">Сбросить</button>
+            </div>
+        </aside>
+        <section class="catalog-section">
+            <div id="catalog-anime-list" class="catalog-anime-grid"></div>
+        </section>
+    </main>
+    <footer>
+        <div class="social-links animate-sequential">
+            <a href="#" class="social-link"><img src="../images/icon-telegram.png" alt="Telegram"></a>
+            <a href="#" class="social-link"><img src="../images/icon-discord.png" alt="Discord"></a>
+            <a href="#" class="social-link"><img src="../images/icon-github.png" alt="GitHub"></a>
+        </div>
+    </footer>
+    <script src="../scripts/script-catalog-anime.js"></script>
+</body>
+</html>

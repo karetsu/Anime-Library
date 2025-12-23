@@ -1,0 +1,434 @@
+:root {
+    --primary: #ff4757;
+    --dark: #1e272e;
+    --light: #f5f6fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    height: 100%;
+}
+
+.body-general-page {
+    position: relative;
+    overflow: hidden;
+    max-width: 1500px;
+    padding: 0 2rem;
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.body-general-page::after {
+    content: '';
+    position: absolute;
+    top: 5rem;
+    left: 55%;
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/main-chan.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: -1;
+}
+
+.body-general-page::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: rgba(200, 71, 100, 0.2);
+    filter: blur(80px);
+    z-index: -2;
+    
+    top: 80%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+}
+
+/* Навигационный header */
+.navbar {
+    color: var(--dark);
+    padding: 1.5rem 0;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 3rem;
+}
+
+.nav-link {
+    color: var(--dark);
+    padding: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/*Мейн*/
+.main-general-page {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.main-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.main-headers {
+    width: 50%;
+    color: var(--dark);
+}
+
+.main-headers h1 {
+    font-size: 72pt;
+    line-height: 6rem;
+}
+
+.main-headers h2 {
+    font-weight: 500;
+    font-size: 16pt;
+    line-height: 3rem;
+    margin: 32px 0;
+}
+
+.main-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.button-catalog {
+    text-decoration: none;
+    position: relative;
+    background: linear-gradient(135deg, var(--primary) 50%, var(--dark) 50%);
+    background-size: 250% 250%;
+    background-position: right bottom;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 20px 40px;
+    font-size: 12pt;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease, color 0.3s;
+}
+
+.button-catalog:hover {
+    box-shadow: 0 0 12px rgba(236, 84, 84, 0.5);
+    background-position: left top;
+    scale: 1.05;
+}
+
+.button-top {
+    background-color: var(--light);
+    color: var(--dark);
+    text-decoration: none;
+    border: none;
+    border-radius: 100px;
+    padding: 20px 40px;
+    font-size: 12pt;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-top:hover {
+    box-shadow: 0 0 16px rgba(100, 100, 200, 0.3);
+    scale: 1.05;
+}
+
+/*Подвал*/
+footer {
+    padding-bottom: 6rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 0;
+}
+
+.social-link img {
+    max-width: 42px;
+    filter: invert(0.05);
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, var(--primary) 50%, transparent 50%);
+    background-size: 250% 250%;
+    background-position: right bottom;
+    border-radius: 4px;
+}
+
+.social-link img:hover {
+    rotate: 8deg;
+    transform: translate(4px, -4px);
+    scale: 1.1;
+    box-shadow: 0 0 16px rgba(200, 71, 100, 0.2);
+    background-position: left top;
+}
+
+/*Страница случайного аниме*/
+.body-random-anime-page {
+    max-width: 1500px;
+    padding: 0 2rem;
+    margin: 0 auto;
+}
+
+.main-random-anime-page h1 {
+    padding: 0 2rem;
+    margin-top: 1rem;
+}
+
+.main-random-wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+.main-random-cover-container {
+    width: 35%;
+    min-width: 450px;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.main-random-cover-container img {
+    border-radius: 12px;
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 16px rgba(100, 100, 200, 0.3);
+}
+
+.main-random-cover-container button {
+    font-weight: 500;
+    padding: 16px;
+    margin: 1rem 0;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--dark);
+    color: var(--light);
+    cursor: pointer;
+    background: linear-gradient(135deg, var(--primary) 50%, var(--dark) 50%);
+    background-size: 250% 250%;
+    background-position: right bottom;
+    transition: all 0.3s ease, scale 0.2s;
+}
+
+.main-random-cover-container button:hover {
+    box-shadow: 0 0 16px rgba(200, 71, 100, 0.5);
+    scale: 1.02;
+    background-position: left top;
+}
+
+.main-random-cover-container button:active {
+    transform: translateY(2px);
+}
+
+.main-random-description {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/*Топ 20*/
+.body-top-anime-page {
+    max-width: 1500px;
+    padding: 0 2rem;
+    margin: 0 auto;
+}
+
+.top-anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.top-anime-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(100, 100, 200, 0.2);
+
+    opacity: 0;
+    animation: fadeInUp 0.6s forwards;
+
+    transition: scale 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-anime-item:hover {
+    scale: 1.02;
+    box-shadow: 0 2px 10px rgba(100, 100, 200, 0.2);
+}
+
+.top-anime-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.top-anime-item h3 {
+    padding: 10px;
+    font-size: 14px;
+    margin: 0;
+}
+
+/*Каталог*/
+.body-catalog-anime {
+    max-width: 1500px;
+    padding: 0 2rem;
+    margin: 0 auto;
+}
+
+.main-catalog-anime {
+    display: flex;
+    flex-direction: row;
+}
+
+.filter-sidebar {
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    position: sticky;
+    align-self: flex-start; 
+    top: 0px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.status-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-button {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--primary) 50%, var(--dark) 50%);
+    background-size: 250% 250%;
+    background-position: right bottom;
+    box-shadow: 0 2px 8px rgba(100, 100, 200, 0.3);
+    color: var(--light);
+    font-weight: 500;
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+    background-position: left top;
+    color: var(--light);
+}
+
+.filter-button:active {
+    scale: 0.97;
+}
+
+.secondary {
+    background: linear-gradient(135deg, var(--primary) 50%, var(--light) 50%);
+    background-size: 250% 250%;
+    background-position: right bottom;
+    color: var(--dark);
+}
+
+.catalog-section {
+    flex: 1;
+    padding: 20px;
+}
+
+.catalog-anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.catalog-anime-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(100, 100, 200, 0.2);
+
+    opacity: 0;
+    animation: fadeInUp 0.6s forwards;
+
+    transition: scale 0.2s ease, box-shadow 0.2s ease;
+}
+
+.catalog-anime-item:hover {
+    scale: 1.02;
+    box-shadow: 0 2px 10px rgba(100, 100, 200, 0.2);
+}
+
+.catalog-anime-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.catalog-anime-item h3 {
+    padding: 10px;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+    animation-delay: calc(var(--delay, 0) * 0.2s);
+}
